@@ -1,0 +1,11 @@
+.DS_Store
+logs
+target/
+dbt_modules/
+dbt_packages/
+venv-*/
+venv/
+.venv/
+tmp
+.idea
+.vscode
